@@ -14,6 +14,12 @@ public enum Errorcode {
     KEY_INVALID(1001,"Invalid message key"),
     UNCATEGORIZED_EXCEPTION(9999, "UNCATEGORIZED_EXCEPTION"),
     TOKEN_INVALIDATED(1005,"Token invalid"),
+    PRICE_MUST_BE_NUMERIC(1010, "Giá tiền chỉ được nhập chữ số"),
+    INVALID_STATUS(1011, "Trạng thái không hợp lệ"),
+    TOPIC_NOT_FOUND(1012, "Chủ đề không tồn tại"),
+    EMAIL_NOT_FOUND(1013, "Email không tồn tại"),
+    EMAIL_INVALID(1014, "Email không hợp lệ"),
+    INVALID_CREDENTIALS(1015, "Thông tin đăng nhập không hợp lệ"),
 
     ;
 
